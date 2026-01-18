@@ -1,0 +1,20 @@
+
+# Binaries and Artifacts
+images/*.img
+twrp_dev/*.img
+*.img
+*.gz
+*.tar.xz
+
+# Extracted boot image components
+twrp_dev/kernel
+twrp_dev/ramdisk
+twrp_dev/second
+
+# Temporary files
+tmp/
+*.log
+console-ramoops.log
+
+# Build directories
+kexec-build/
